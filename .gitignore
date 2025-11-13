@@ -1,0 +1,6 @@
+*.csv
+Chrome_Bin/
+Chrome_Driver/
+*.pth
+__pycache__/
+client_secret.json
